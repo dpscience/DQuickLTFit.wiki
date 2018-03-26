@@ -1,16 +1,57 @@
-Copyright (c) 2016-2018 Danny Petschke 
+# DQuickLTFit  <img src="https://github.com/dpscience/DQuickLTFit/blob/master/Images/IconPNGRounded.png" width="25" height="25">   
 
-contact: danny.petschke@uni-wuerzburg.de
+<b>DQuickLTFit</b> - A Least-Square Fitting Tool for the Analysis of Positron-Lifetime Spectra consisting of discrete specific Lifetimes using the Levenberg-Marquardt Algorithm<br>
 
-**DQuickLTFit** - A Least-Square Fitting Tool for the Analysis of Positron Lifetime Spectra consisting of discrete specific Lifetimes using the Levenberg-Marquardt Algorithm.
-
-**This Wiki covers version v3.0**
+**Copyright (c) 2016-2018 Danny Petschke** (danny.petschke@uni-wuerzburg.de)<br><br> 
 
 
-1. **Getting started** 
+# How to cite this Software?
 
-Installation
-Run
+You can **cite all versions** by using the **DOI 10.5281/zenodo.1168285**. This DOI represents all versions, and will always resolve to the latest one.<br>
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.1168285.svg)](https://doi.org/10.5281/zenodo.1168285)
+
+**DQuickLTFit v2.06:**<br>[![DOI](https://zenodo.org/badge/120471586.svg)](https://zenodo.org/badge/latestdoi/120471586)<br>
+**DQuickLTFit v3.0:**<br>[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.1202345.svg)](https://doi.org/10.5281/zenodo.1202345)<br><br>
+
+# About
+
+<b>DQuickLTFit</b> software is written in C++ ([Qt-framework](https://www.qt.io/)) and implements the [MPFIT](https://www.physics.wisc.edu/~craigm/idl/cmpfit.html) C library [1] for solving the non-linear least-square problem using the Levenberg-Marquardt algorithm. 
+MPFIT was ported from [MINPACK-1](http://www.netlib.org/minpack/) library [2,3].<br>
+
+**References**<br>
+[1] [C.B. Markwardt. Astron. Data Anal. Softw. Syst. XVIII ASP Conf. Ser. 2009; 411: 251.](https://arxiv.org/abs/0902.2850)<br>
+[2] [J.J. Moré. in: Springer, Berlin, Heidelberg; 1978: pp. 105–116. doi:10.1007/BFb0067700](https://link.springer.com/chapter/10.1007/BFb0067700).<br>
+[3] [MINPACK-1, Jorge More'](http://www.netlib.org/minpack/)<br><br>
+
+# License (GNU General Public License)
+
+<p align="justify">This program is free software: you can redistribute it and/or modify<br>
+it under the terms of the GNU General Public License as published by<br>
+the Free Software Foundation, either version 3 of the License, or<br>
+(at your option) any later version.<br><br>
+
+This program is distributed in the hope that it will be useful,<br>
+but WITHOUT ANY WARRANTY; without even the implied warranty of<br>
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.<br><br></p>
+
+For more details see [GNU General Public License v3](https://www.gnu.org/licenses/gpl-3.0)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
