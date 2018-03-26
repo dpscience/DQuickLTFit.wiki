@@ -1,33 +1,32 @@
-## **1. Software Overview**  
+## **1. software overview**  
 
 Three dialogs appear after starting DQuickLTFit:
 
-- **Scope** [see **section 1.1**]
-- **Plot** [see **section 1.2**]
-- **Results** [see **section 1.3**]
+- **scope** [see **section 1.2**]
+- **plot** [see **section 1.3**]
+- **results** [see **section 1.4**]
 
 <br><img src="Images/overview.png">
 
-> **Fig. 1:** Software Overview
+> **Fig. 1:** software overview
 
 <br><br>
 
-## 1.1 The Scope Dialog
+## 1.2. the scope dialog
   
-The Scope Dialog represents the main user interface where all configurations for preparing and running the fit are made.<br><br> 
-<img src="Images/scope_overview.png">
+The scope dialog represents the main user interface where all configurations for preparing and running the fit are made.<br><br> 
 
-> **Fig. 2:** Scope Dialog
-
-<br><br>
+## 1.2.1 open, save or create a project
 
 <img src="Images/scope_tab_open_small.png">
-> **Fig. 3:** Open, save or create a new project.
+> **Fig. 3:** open, save or create a new project
 
 <br><br>
 
+## 1.2.2 lifetime data import
+
 <img src="Images/scope_tab_importASCII_small.png">
-> **Fig. 4:** Import the lifetime data to your project.
+> **Fig. 4:** import the lifetime data to your project
 
 <br><br>
 
@@ -36,23 +35,29 @@ The Scope Dialog represents the main user interface where all configurations for
 
 <br><br>
 
+## 1.2.3 configure the display
+
 <img src="Images/scope_tab_display_small.png">
-> **Fig. 6:** Choose what should be made visible in your project.
+> **Fig. 6:** Choose the content which should be visible in your project.
 
 <br><br>
+
+## 1.2.4 export the fit results
 
 <img src="Images/scope_tab_export_small.png">
 > **Fig. 7:** Export the currently selected fit results as pdf or html file or save the plot as image.
 
 <br><br>
 
+## 1.2.5 the calculator
+
 <img src="Images/scope_tab_calculator_small.png">
-> **Fig. 8:** Export the currently selected fit results as pdf or html file or save the plot as image.
+> **Fig. 8:** Open the low weight calculator.
 
 <br><br>
 
 <img src="Images/calculator_demo.png">
-> **Fig. 9:** Embedded low weight calculator
+> **Fig. 9:** embedded low weight calculator
 
 <br><br>
 
@@ -61,8 +66,53 @@ The Scope Dialog represents the main user interface where all configurations for
 
 <br><br>
 
-<img src="Images/scope_tab_about_small.png">
-> **Fig. 11:** Shows the copyright, contact and the necessary information about DQuickLTFit.
+## 1.2.6 fit configuration and fitting
+
+<img src="Images/scope_overview.png">
+
+> **Fig. 2:** scope dialog
+
+<br><br>
+
+<img src="Images/FitIsRunning.png">
+
+> **Fig. 2:** scope dialog
+
+<br><br>
+
+
+## 1.3. the plot dialog
+  
+<img src="Images/plot_scale.png">
+
+> **Fig. 2:** plot dialog
+
+<br><br>
+
+<img src="Images/plot_tab.png">
+
+> **Fig. 2:** blabla...
+
+<br><br>
+
+## 1.4. the result dialog
+  
+<img src="Images/results_overview.png">
+
+> **Fig. 2:** results dialog
+
+<br><br>
+
+<img src="Images/results_tab.png">
+
+> **Fig. 2:** results dialog
+
+<br><br>
+
+<img src="Images/results_zoom.png">
+<img src="Images/results_zoom_2.png">
+
+> **Fig. 2:** results dialog
 
 <br><br>
 
