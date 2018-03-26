@@ -6,7 +6,7 @@ Three dialogs appear after starting DQuickLTFit:
 - **Plot** [see **section 1.2**]
 - **Results** [see **section 1.3**]
 
-<br><img src="/Images/overview.png">
+<br><img src="Images/overview.png">
 
 > **Fig. 1:** Software Overview
 
@@ -15,7 +15,7 @@ Three dialogs appear after starting DQuickLTFit:
 ## 1.1 The Scope Dialog
   
 The Scope Dialog represents the main user interface where all configurations for preparing and running the fit are made.<br><br> 
-<img src="/Images/scope_overview.png">
+<img src="Images/scope_overview.png">
 
 > **Fig. 2:** Scope Dialog
 
