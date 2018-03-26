@@ -6,7 +6,7 @@ Three dialogs appear after starting DQuickLTFit:
 - **Plot** [see **section 1.2**]
 - **Results** [see **section 1.3**]
 
-<br><img src="/Images/overview.png" height="250">
+<br><img src="/Images/overview.png">
 
 > **Fig. 1:** Software Overview
 
